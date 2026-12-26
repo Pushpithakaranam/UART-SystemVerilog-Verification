@@ -1,0 +1,29 @@
+
+# Simulation executables
+uart_sim
+uart_tx_sim
+uart_rx_sim
+uart_loopback_sim
+baud_test
+
+# QuestaSim / ModelSim generated files
+work/
+transcript
+vsim.wlf
+*.wlf
+
+# Waveform viewer settings
+*.gtkw
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

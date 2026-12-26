@@ -1,0 +1,21 @@
+interface uart_interface;
+
+    // Clock and reset
+    logic clk;
+    logic reset;
+
+    // Baud generator signal
+    logic baud_tick;
+
+    // UART Transmitter signals
+    logic tx_start;
+    logic [7:0] tx_data;
+    logic tx;
+    logic tx_done;
+
+    // UART Receiver signals
+    logic rx;
+    logic [7:0] rx_data;
+    logic rx_done;
+
+endinterface
